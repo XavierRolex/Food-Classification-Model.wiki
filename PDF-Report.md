@@ -36,7 +36,6 @@ This dataset combined national open databases to analyze various aspects of food
 - **Target Variable**: Healthy food 
 - **Missing Values**: Our dataset includes some missing values in certain columns. These missing values will be handled through imputation techniques or by removing the rows or columns with excessive missing data, depending on the extent of the missing values. Imputation methods such as replacing missing values with the mean, median, or mode for numerical columns, or using the most frequent category for categorical columns will be applied. If the missing data is minimal, affected rows or columns may be dropped to avoid skewing the analysis.
 ### 1.3 Type of Task
-- **Classification or Regression**: Indicate whether this is a classification or regression task and explain its significance.
 
 This project involves a classification problem where our goal is to categorize various food items into categories of "healthy" and "unhealthy" based on their nutrient composition. In this case, categories are binary( healthy= 1, unhealthy= 0).  The model will differentiate between these two categories using features such as protein content, vitamins, fats, and minerals.
 
