@@ -22,9 +22,9 @@
 
 ## Problem Definition and Dataset Description
 ### 1.1 Problem Statement
-- The goal of this project is to train a machine learning model to classify different types of food as either healthy or unhealthy.
-- The model will analyze various features in the dataset, including nutritional components of food items, to determine their classification.
-  
+
+This dataset is designed to train a model that classifies various types of food as either healthy or unhealthy. The model will analyze multiple columns of data, each containing nutrient information for the respective food items. By evaluating factors such as protein, vitamins, carbohydrates, and more, the model will determine whether a food item meets the criteria for being classified as healthy or unhealthy. The goal is to build a reliable classifier that can predict the health status of food items based on the nutrient content provided in the dataset.
+
 ### 1.2 Dataset Description
 - **Source**: Where the dataset was obtained.
 - **Size**: Number of rows and columns.
