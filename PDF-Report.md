@@ -15,12 +15,12 @@
 1. [Problem Definition and Dataset Description](#problem-definition-and-dataset-description) 
 2. [Data Preprocessing and Exploratory Data Analysis (EDA)](#data-preprocessing-and-exploratory-data-analysis-eda)
 3. [Model Training and Evaluation](#model-training-and-evaluation)
-4. [Hyperparameter Tuning](#hyperparameter-tuning)
+4. [Hyperparameter Tuning](#hyperparameter-tuning) 
 5. [Final Comparison and Conclusion](#final-comparison-and-conclusion)
 
 ---
 
-## Problem Definition and Dataset Description
+## Problem Definition and Dataset Description 
 ### 1.1 Problem Statement
 
 This dataset is designed to train a model that classifies various types of food as either healthy or unhealthy. The model will analyze multiple columns of data, each containing nutrient information for the respective food items. By evaluating factors such as protein, vitamins, carbohydrates, and more, the model will determine whether a food item meets the criteria for being classified as healthy or unhealthy. The goal is to build a reliable classifier that can predict the health status of food items based on the nutrient content provided in the dataset.
