@@ -22,7 +22,8 @@
 
 ## Problem Definition and Dataset Description
 ### 1.1 Problem Statement
-- **Brief description of the problem**: Define the problem you are solving, what the dataset is about, and the goal.
+- The goal of this project is to train a machine learning model to classify different types of food as either healthy or unhealthy.
+- The model will analyze various features in the dataset, including nutritional components of food items, to determine their classification.
   
 ### 1.2 Dataset Description
 - **Source**: Where the dataset was obtained.
