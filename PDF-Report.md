@@ -34,12 +34,11 @@ This dataset combined national open databases to analyze various aspects of food
 - **Size**: 439299 
 - **Features**: 51 (e.g., food name, energy content, protein content,etc.).
 - **Target Variable**: Healthy food 
-- **Missing Values**: Our dataset includes some missing values in some of the columns. Hence, these missing values will be handled through imputation techniques or by removing the rows or columns with excessive missing data, depending on the extent of the missing values. The missing values will be replaced with the mean, median, or mode for numerical columns, or using the most frequent category for categorical columns. If the missing data is minimal, we might choose to drop the affected rows or columns to avoid skewing the analysis.
-
+- **Missing Values**: Our dataset includes some missing values in certain columns. These missing values will be handled through imputation techniques or by removing the rows or columns with excessive missing data, depending on the extent of the missing values. Imputation methods such as replacing missing values with the mean, median, or mode for numerical columns, or using the most frequent category for categorical columns will be applied. If the missing data is minimal, affected rows or columns may be dropped to avoid skewing the analysis.
 ### 1.3 Type of Task
 - **Classification or Regression**: Indicate whether this is a classification or regression task and explain its significance.
 
-This project involves a classification problem where our goal is to categorize various food items into categories of "healthy" and "unhealthy" based on their nutrient composition. In this case, categories are binary( healthy= 1, unhealthy= 0), making it essential to train a model that can differentiate between these two categories based on features such as protein content, vitamins, fats and minerals.
+This project involves a classification problem where our goal is to categorize various food items into categories of "healthy" and "unhealthy" based on their nutrient composition. In this case, categories are binary( healthy= 1, unhealthy= 0).  The model will differentiate between these two categories using features such as protein content, vitamins, fats, and minerals.
 
 Significance: Classifying food items into categories of healthy and unhealthy has significant implications for public health, nutrition and sustainable food systems. Furthermore, classifying food items based on their nutrient data, this model can help researchers, policymakers and consumers make informed decisions about food choices. Additionally, it supports efforts to promote healthier diets and sustainable food production practices.
 
