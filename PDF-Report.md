@@ -1,0 +1,103 @@
+# CSE 445: Machine Learning - Phase # 1
+
+## Project Overview
+- **Course**: CSE 445: Machine Learning  
+- **Section**: 4  
+- **Semester**: Spring 2025  
+- **Project Phase**: #1  
+- **Deadline**: April 8, 2025  
+- **Focus**: Data Processing, Exploratory Data Analysis (EDA), and Model Evaluation
+
+---
+
+## Contents
+
+1. [Problem Definition and Dataset Description](#problem-definition-and-dataset-description)
+2. [Data Preprocessing and Exploratory Data Analysis (EDA)](#data-preprocessing-and-exploratory-data-analysis-eda)
+3. [Model Training and Evaluation](#model-training-and-evaluation)
+4. [Hyperparameter Tuning](#hyperparameter-tuning)
+5. [Final Comparison and Conclusion](#final-comparison-and-conclusion)
+
+---
+
+## Problem Definition and Dataset Description
+### 1.1 Problem Statement
+- **Brief description of the problem**: Define the problem you are solving, what the dataset is about, and the goal.
+  
+### 1.2 Dataset Description
+- **Source**: Where the dataset was obtained.
+- **Size**: Number of rows and columns.
+- **Features**: Key columns in the dataset (e.g., food contents, food type, etc.).
+- **Target Variable**: The column you're predicting.
+- **Missing Values**: Discuss if there are any missing data points and how they will be handled.
+
+### 1.3 Type of Task
+- **Classification or Regression**: Indicate whether this is a classification or regression task and explain its significance.
+
+---
+
+## Data Preprocessing and Exploratory Data Analysis (EDA)
+### 2.1 Handling Missing Values
+- **Techniques used**: Describe the methods used to handle missing data (e.g., imputation, removal, etc.).
+
+### 2.2 Feature Engineering
+- **Transformations**: Scaling, encoding, feature selection, or creation.
+
+### 2.3 Outlier Detection and Handling
+- **Outlier detection methods**: Explain the methods used to identify and handle outliers.
+
+### 2.4 Data Distribution and Summary Statistics
+- **Statistics**: Present key statistics of the dataset (mean, median, standard deviation).
+
+### 2.5 Visualization
+- **Visualizations**: Include histograms, box plots, correlation heatmaps, and scatter plots.
+- **Justification**: Provide an explanation of the visualization methods used and the insights derived from them.
+
+---
+
+## Model Training and Evaluation
+### 3.1 Models to be Used
+- **Regression Models**: 
+  - Linear Regression
+  - Decision Tree Regressor
+- **Classification Models**:
+  - Logistic Regression
+  - Decision Tree Classifier
+
+### 3.2 Evaluation Metrics
+#### Regression Metrics:
+- **Mean Absolute Error (MAE)**
+- **Root Mean Squared Error (RMSE)**
+- **R-Squared (R²)**
+- **Adjusted R-Squared**
+
+#### Classification Metrics:
+- **Confusion Matrix**
+- **Accuracy**
+- **Precision**
+- **Recall**
+- **F1 Score**
+
+---
+
+## Hyperparameter Tuning
+### 4.1 Tuning Methods
+- **Grid Search** or **Random Search**: Discuss which hyperparameter tuning method was used.
+  
+### 4.2 Model Performance Comparison
+- **Before and After Tuning**: Compare the model performance before and after tuning.
+- **Best Parameters**: Present the best parameters obtained from the tuning process.
+
+---
+
+## Final Comparison and Conclusion
+### 5.1 Model Comparison
+- **Which Model Performs Best?**: Compare the performance of the models and justify which one is the best for the dataset.
+  
+### 5.2 Key Insights
+- **Summary**: Provide insights gained from the entire workflow, including preprocessing, EDA, model training, and hyperparameter tuning.
+
+### 5.3 Final Recommendation
+- **Model Selection**: Provide a final recommendation on which model should be selected based on the performance metrics.
+
+---
