@@ -47,6 +47,17 @@ Significance: Classifying food items into categories of healthy and unhealthy ha
 ### 2.1 Handling Missing Values
 - **Techniques used**: Describe the methods used to handle missing data (e.g., imputation, removal, etc.).
 
+In our dataset, the presence of missing values was initially checked using the `isnull()` and `sum()` functions, which helped us identify the features with missing data. We first printed the missing values for each column and then dropped the columns where more than 50% of the data was missing.
+
+For the remaining missing values, we used imputation as a technique to fill in the gaps. In numerical columns, missing values were imputed with the mean of each respective column, a common approach where missing values are replaced with the average value of the feature.
+
+For categorical columns, we imputed missing values with the mode, i.e., the most frequent value in the column, as this is a reasonable assumption that the majority class would likely be the most appropriate replacement.
+
+Imputation was chosen to avoid data loss, ensuring that valuable data is retained for modeling without introducing significant bias.
+
+
+
+
 ### 2.2 Feature Engineering
 - **Transformations**: Scaling, encoding, feature selection, or creation.
 
