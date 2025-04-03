@@ -45,7 +45,6 @@ Significance: Classifying food items into categories of healthy and unhealthy ha
 
 ## Data Preprocessing and Exploratory Data Analysis (EDA)
 ### 2.1 Handling Missing Values
-- **Techniques used**: Describe the methods used to handle missing data (e.g., imputation, removal, etc.).
 
 In our dataset, the presence of missing values was initially checked using the `isnull()` and `sum()` functions, which helped us identify the features with missing data. We first printed the missing values for each column and then dropped the columns where more than 50% of the data was missing.
 
@@ -55,11 +54,27 @@ For categorical columns, we imputed missing values with the mode, i.e., the most
 
 Imputation was chosen to avoid data loss, ensuring that valuable data is retained for modeling without introducing significant bias.
 
-
-
-
 ### 2.2 Feature Engineering
 - **Transformations**: Scaling, encoding, feature selection, or creation.
+
+In the feature engineering step, several transformations were applied to the dataset to prepare it for model training:
+
+<b>i) Feature Creation (Target Variable Creation):</b>
+
+A new target variable, healthy, was created based on the health_score feature. The healthy column was defined as a binary classification target, where foods with a health score greater than or equal to the median health score were labeled as healthy (1), and those below the median were labeled as unhealthy (0).
+
+<b>ii) Feature Scaling:</b>
+
+Normalization of numerical features was performed using StandardScaler to scale the features to have a mean of 0 and a standard deviation of 1. This step ensures that all numerical features are on the same scale, which is important for machine learning algorithms that are sensitive to the scale of the data (such as Logistic Regression and Decision Trees).
+
+The data was split into training and testing sets before scaling.The scaling was applied only to the numerical columns
+
+<b>iii) Feature Encoding:</b>
+
+The healthy column, which is the target variable, was encoded into a binary format (0 for unhealthy, 1 for healthy). Since this is already a numeric feature, no further encoding was necessary.
+
+These transformations ensure that the data is in an appropriate format and scale for the models, improving the performance and accuracy of the classification algorithms.
+
 
 ### 2.3 Outlier Detection and Handling
 - **Outlier detection methods**: Explain the methods used to identify and handle outliers.
