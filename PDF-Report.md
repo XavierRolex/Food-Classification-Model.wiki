@@ -204,11 +204,28 @@ We chose this model for its ability to handle both linear and non-linear relatio
 
 ### 3.2 Evaluation Metrics
 #### Classification Metrics:
-- **Confusion Matrix**
-- **Accuracy**
-- **Precision**
-- **Recall**
-- **F1 Score**
+After training the Logistic Regression and Decision Tree Classifier models, we evaluated their performance using several classification metrics to assess their effectiveness in predicting whether a food item is healthy or unhealthy.
+
+- **Confusion Matrix:**  A confusion matrix was generated to visualize the performance of both models in classifying the food items. It shows the true positives, false positives, true negatives, and false negatives. This matrix allows us to assess how well the models correctly predicted the healthy and unhealthy categories.
+- **Accuracy:** Accuracy is the proportion of correct predictions (both healthy and unhealthy) to the total number of predictions. It provides a general overview of how well the model performed. Higher accuracy indicates that the model made more correct predictions overall.
+
+Formula:
+Accuracy= (True Positive + True Negative)/ (True Positive + True Negative + False Positive + False Negative)
+- **Precision:** Precision measures the proportion of true positives (correctly predicted healthy items) out of all the predicted positives. It answers the question, "Of all the items predicted as healthy, how many were actually healthy?" Precision is important when the cost of false positives (predicting unhealthy items as healthy) is high.
+
+Formula:
+Precision= True Positive/ (True Positive + False Positive)
+- **Recall:** Recall: Recall, also known as sensitivity or true positive rate, measures the proportion of actual positives (healthy items) that were correctly predicted. It answers the question, "Of all the actual healthy items, how many were correctly identified as healthy?" Recall is critical when false negatives (predicting healthy items as unhealthy) are costly.
+
+Formula:
+Recall= True Positive / (True Positive + False Negative) 
+- **F1 Score:**  The F1 score is the harmonic mean of precision and recall. It provides a balance between precision and recall and is useful when you need a single metric to compare models, especially when there is an imbalance between the classes. A higher F1 score indicates a better balance between precision and recall.
+
+Formula:
+F1 Score= 2 x (Precision x Recall) / (Precision + Recall)
+
+
+In our project, the classification models (Logistic Regression and Decision Tree Classifier) were evaluated using these metrics to determine their effectiveness in classifying food items as healthy or unhealthy. The confusion matrix was visualized to understand the number of correct and incorrect predictions, and the other metrics provided a detailed view of each model’s performance, helping us compare their strengths and weaknesses.
 
 ---
 
