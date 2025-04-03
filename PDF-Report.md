@@ -240,7 +240,7 @@ In our project, the classification models (Logistic Regression and Decision Tree
 ---
 
 ## Final Comparison and Conclusion
-### 5.1 Model Comparison
+### 5.1 Model Comparison 
 - **Which Model Performs Best?**: Compare the performance of the models and justify which one is the best for the dataset.
   
 ### 5.2 Key Insights
