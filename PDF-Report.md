@@ -141,24 +141,53 @@ By analyzing these statistics, we ensured that our dataset was well-prepared for
 - **Visualizations**: Include histograms, box plots, correlation heatmaps, and scatter plots.
 - **Justification**: Provide an explanation of the visualization methods used and the insights derived from them.
 
+Visualizations are crucial for understanding data before modeling. They help in:
+
+- Identifying data distribution to apply appropriate transformations.
+
+- Detecting outliers that can skew model predictions.
+
+- Recognizing feature relationships to reduce multicollinearity.
+
+- Understanding patterns in the dataset to choose the right algorithms.
+
+We used histograms, box plots, correlation heatmaps and scatter plots to visualize our obtained data after preprocessing it.
+
+<b> i) Histograms</b>
+
+Histograms provide a graphical representation of the distribution of numerical features. By plotting histograms, we can determine whether a feature follows a normal distribution, is skewed, or has multiple peaks.
+
+Insight:
+
+<b> ii) Box Plot</b>
+
+Box plots help visualize the spread of numerical features and detect outliers using the interquartile range (IQR).
+
+Insight:
+
+<b> iii) Correlation Heatmap:</b>
+
+A correlation heatmap helps us understand the relationships between numerical features. High correlation between two features may indicate redundancy.
+
+Insight:
+
+<b> iv) Scatter Plot:</b>
+
+Scatter plots help visualize relationships between two numerical features and identify patterns, clusters, or linear relationships.
+
+Insight:
+
+By leveraging these visualizations, we ensured that our preprocessing decisions were data-driven and enhanced model performance.
+
 ---
 
 ## Model Training and Evaluation
 ### 3.1 Models to be Used
-- **Regression Models**: 
-  - Linear Regression
-  - Decision Tree Regressor
 - **Classification Models**:
   - Logistic Regression
   - Decision Tree Classifier
 
 ### 3.2 Evaluation Metrics
-#### Regression Metrics:
-- **Mean Absolute Error (MAE)**
-- **Root Mean Squared Error (RMSE)**
-- **R-Squared (R²)**
-- **Adjusted R-Squared**
-
 #### Classification Metrics:
 - **Confusion Matrix**
 - **Accuracy**
