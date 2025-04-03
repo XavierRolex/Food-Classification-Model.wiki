@@ -55,7 +55,6 @@ For categorical columns, we imputed missing values with the mode, i.e., the most
 Imputation was chosen to avoid data loss, ensuring that valuable data is retained for modeling without introducing significant bias.
 
 ### 2.2 Feature Engineering
-- **Transformations**: Scaling, encoding, feature selection, or creation.
 
 In the feature engineering step, several transformations were applied to the dataset to prepare it for model training:
 
@@ -78,6 +77,32 @@ These transformations ensure that the data is in an appropriate format and scale
 
 ### 2.3 Outlier Detection and Handling
 - **Outlier detection methods**: Explain the methods used to identify and handle outliers.
+
+
+
+Outlier detection is an important step in data preprocessing as outliers can significantly affect model performance. In our project, we used the Interquartile Range (IQR) method to detect and handle outliers in the dataset. This method is effective in identifying values that fall outside the expected range, which can distort the analysis and model results.
+
+<b>i) Outlier Detection Using IQR</b>
+
+The IQR method calculates the range between the 25th percentile (Q1) and 75th percentile (Q3) of the data. Any data point that falls
+below <b> Q1-1.5X IQR</b> or above <b>Q3+1.5XIQR</b> is considered as an outlier.
+
+<b>Step 1:</b> Calculate the <b>Q1</b> (25th percentile) and <b>Q3</b> (75th percentile) values for each numerical feature.
+
+<b>Step 2:</b> Calculate the IQR for each feature: <b>IQR=Q3−Q1</b>
+
+<b>Step 3</b>: Identify outliers based on the threshold defined by 1.5 times the IQR:
+
+Lower bound: <b> Q1 - 1.5 X IQR </b>
+
+Upper bound: <b> Q3 + 1.5 X IQR </b>
+
+<b>ii) Handling Outliers:</b>
+In our approach, we handled outliers by removing the rows that had extreme values identified by the IQR method. This ensures that the model training process is not skewed by data points that do not represent the general trend.
+
+By removing outliers, we reduce the risk of overfitting and ensure that the models generalize better. The IQR method is chosen because it is a non-parametric approach, which doesn't make assumptions about the distribution of the data, making it robust for this type of task.
+
+This method is simple, yet effective in improving model performance by ensuring that the data used for training is clean and representative of the underlying patterns in the dataset.
 
 ### 2.4 Data Distribution and Summary Statistics
 - **Statistics**: Present key statistics of the dataset (mean, median, standard deviation).
