@@ -1,4 +1,4 @@
-# CSE 445: Machine Learning - Phase # 1
+# CSE 445: Machine Learning - Phase # 1 
 
 ## Project Overview
 - **Course**: CSE 445: Machine Learning  
