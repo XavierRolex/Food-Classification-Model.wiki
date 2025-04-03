@@ -76,9 +76,6 @@ These transformations ensure that the data is in an appropriate format and scale
 
 
 ### 2.3 Outlier Detection and Handling
-- **Outlier detection methods**: Explain the methods used to identify and handle outliers.
-
-
 
 Outlier detection is an important step in data preprocessing as outliers can significantly affect model performance. In our project, we used the Interquartile Range (IQR) method to detect and handle outliers in the dataset. This method is effective in identifying values that fall outside the expected range, which can distort the analysis and model results.
 
