@@ -102,7 +102,40 @@ By removing outliers, we reduce the risk of overfitting and ensure that the mode
 This method is simple, yet effective in improving model performance by ensuring that the data used for training is clean and representative of the underlying patterns in the dataset.
 
 ### 2.4 Data Distribution and Summary Statistics
-- **Statistics**: Present key statistics of the dataset (mean, median, standard deviation).
+
+Understanding the data distribution is essential for analyzing patterns, identifying skewness, and determining the appropriate preprocessing steps. In our project, we computed key statistical measures, including mean, median, standard deviation, and quartiles, to summarize the dataset.
+
+Summary Statistics Calculation
+To obtain an overview of the dataset, we used the `describe()` function from pandas, which provides essential statistics for each numerical column, such as:
+
+- Mean: The average value of the feature.
+
+- Median: The middle value that separates the lower half from the upper half.
+
+- Standard Deviation: Measures how spread out the data points are.
+
+- Minimum & Maximum: The smallest and largest values in the dataset.
+
+- Percentiles (25%, 50%, 75%): These represent quartiles that help in understanding data distribution.
+
+From the summary statistics, we observed:
+
+- Some features had a high standard deviation, indicating significant variability.
+
+- The mean and median were close for most features, suggesting a roughly symmetrical distribution.
+
+- The minimum and maximum values helped identify potential outliers or data entry errors.
+
+Summary statistics and visualizations help us:
+
+- Understand the data spread and identify features with large variations.
+
+- Detect skewed distributions, which may require transformations like log scaling.
+
+- Confirm the presence of outliers, reinforcing the need for appropriate handling.
+
+By analyzing these statistics, we ensured that our dataset was well-prepared for model training, reducing the chances of biases and errors in predictions.
+
 
 ### 2.5 Visualization
 - **Visualizations**: Include histograms, box plots, correlation heatmaps, and scatter plots.
