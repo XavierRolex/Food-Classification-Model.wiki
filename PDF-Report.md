@@ -183,9 +183,24 @@ By leveraging these visualizations, we ensured that our preprocessing decisions 
 
 ## Model Training and Evaluation
 ### 3.1 Models to be Used
-- **Classification Models**:
-  - Logistic Regression
-  - Decision Tree Classifier
+### Classification Models:
+
+1.<b>Logistic Regression:</b>
+
+Logistic Regression is a linear classifier that models the probability of a binary outcome, making it well-suited for classification tasks like determining if a food item is healthy or unhealthy based on various features.
+
+We used the preprocessed dataset with scaled numerical features to train the Logistic Regression model. The target variable indicates whether a food item is healthy (1) or unhealthy (0). The model computes the relationship between the features and the target, and then predicts the probability of each food being healthy.
+
+This model was chosen due to its simplicity, interpretability, and efficiency. It works well for linear relationships and provides insight into how different features influence the prediction.
+
+2.<b>Decision Tree Classifier</b>
+
+The Decision Tree Classifier builds a tree-like model of decisions and their possible consequences. It splits the data at each node based on feature values, making it easier to visualize and interpret.
+
+This model was trained on the same preprocessed and scaled dataset, learning to classify food items into healthy or unhealthy categories by recursively splitting the dataset at each node based on the best feature.
+
+We chose this model for its ability to handle both linear and non-linear relationships in the data. It also has the advantage of being more interpretable compared to other complex models. Moreover, it can capture interactions between features, which might be valuable for classifying foods based on their characteristics.
+
 
 ### 3.2 Evaluation Metrics
 #### Classification Metrics:
