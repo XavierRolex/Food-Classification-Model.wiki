@@ -163,19 +163,58 @@ Insight:
 
 Box plots help visualize the spread of numerical features and detect outliers using the interquartile range (IQR).
 
-Insight:
+Insight:Before Outlier Removal:
+The dataset contains extreme values, especially in "Energy (kcal)", "Potassium (mg)", and "Iron (mg)".
+Many features have values that are significantly higher than others, indicating the presence of outliers.
+After Outlier Removal (IQR Method):
+The extreme values have been significantly reduced.
+The distribution of the data looks more controlled, suggesting better generalization for machine learning models.
+Features such as "Potassium (mg)" and "Vitamin A (mcg)" still have some high values, but overall, the data looks more normalized.
+
+<b>Interpretation:</b>
+
+Removing outliers helps in improving model performance by preventing extreme values from skewing predictions.
+If important data points were removed, we need to ensure that these outliers were truly anomalies and not valuable information.
 
 <b> iii) Correlation Heatmap:</b>
 
 A correlation heatmap helps us understand the relationships between numerical features. High correlation between two features may indicate redundancy.
 
-Insight:
+Insight:The heatmap shows the correlation between various features in the dataset.
+<b>Key Observations:</b>
+Highly correlated features (Red color, close to 1.0):
+"Protein (g)" is highly correlated with "Lipids (g)" and "Phosphorus (mg)".
+"Carbohydrates (g)" and "Fiber (g)" have a moderate positive correlation.
+"Energy (kcal)" has strong correlations with "Lipids (g)" and "Protein (g)", which makes sense as macronutrients contribute to energy intake.
+Negative correlation (Blue color, closer to -1.0):
+"Vitamin C (mg)" shows negative correlations with multiple features, suggesting it behaves differently from macronutrient-based features.
+
+<b>Interpretation</b>:
+
+Highly correlated features may indicate redundancy, meaning we might need to drop some of them to avoid multicollinearity in machine learning models.
+A low correlation between certain features and the target variable could mean they might not be important predictors.
 
 <b> iv) Scatter Plot:</b>
 
 Scatter plots help visualize relationships between two numerical features and identify patterns, clusters, or linear relationships.
 
-Insight:
+Insight:The scatter plot compares "Protein (g)" and "Fiber (g)".
+<b>Key Observations:</b>
+A distinct pattern suggests that higher protein values correspond with a range of fiber values.
+Some extreme outliers exist where fiber is unusually high or protein values are extreme.
+The presence of linear patterns indicates a potential relationship between the two variables.
+
+<b>Interpretation:</b>
+
+There might be specific food types that have both high protein and fiber, such as plant-based foods.
+If the trend is too sharp, it could indicate a data issue or incorrect unit conversions.
+If outliers exist, they should be investigated to determine whether they are true outliers or important variations.
+Final Takeaways
+Outlier Removal: The IQR method successfully reduced extreme values, improving data distribution.
+Correlation Analysis: Certain features are highly correlated, meaning we may need dimensionality reduction techniques like PCA or feature selection.
+Scatter Plot Insights: Protein and Fiber show a relationship, but outliers need further examination.
+﻿
+
 
 By leveraging these visualizations, we ensured that our preprocessing decisions were data-driven and enhanced model performance.
 
