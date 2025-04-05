@@ -289,3 +289,7 @@ In our project, the classification models (Logistic Regression and Decision Tree
 - **Model Selection**: Provide a final recommendation on which model should be selected based on the performance metrics.
 
 ---
+### Contribution:
+1. Suhana Islam:
+2. Nafis Anzum:
+3. Tasfia:
