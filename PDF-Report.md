@@ -273,7 +273,7 @@ In our project, the classification models (Logistic Regression and Decision Tree
 - Hyperparameter tuning is the process of finding the optimal set of hyperparameters for a machine learning model to maximize its performance. These hyperparameters control the learning process and directly impact the model’s ability to generalize well to unseen data.
 Without proper hyperparameter tuning, models might underfit or overfit the dataset.
 To improve model performance, Grid Search Cross-Validation (GridSearchCV) was used for hyperparameter tuning of both the Logistic Regression and Decision Tree Classifier models. Grid Search systematically tests different combinations of hyperparameters and selects the best configuration based on cross-validation performance.
-•	Logistic Regression:
+i)	Logistic Regression:
 -	Tuned Parameters:
 -	C: [0.01, 0.1, 1, 10, 100]
 -	penalty: ['l2']
@@ -281,7 +281,7 @@ To improve model performance, Grid Search Cross-Validation (GridSearchCV) was us
 -	max_iter: [100]
 -	Other Settings: class_weight='balanced'
 -	Tuning Method: GridSearchCV with 3-fold cross-validation and accuracy as the scoring metric
--	Decision Tree Classifier:
+ii)	Decision Tree Classifier:
 -	Tuned Parameters:
 -	criterion: ['gini', 'entropy']
 -	max_depth: [None, 10, 20, 30]
