@@ -315,4 +315,4 @@ ii)	Decision Tree Classifier:
 ### Contribution:
 1. Suhana Islam:
 2. Nafis Anzum:
-3. Tasfia: I worked on cleaning and preparing the data, including fixing missing values and making sure everything was ready for analysis. I also created scatter plots to help show how different variables were related. While all my codes weren't implemented into the final project as my teammates’, I kept working on them and improved them throughout the project. I also tried to fix overfitting, but didn’t get the results I was hoping for. Even though I faced some challenges, I kept working on it and trying to solve the problem, asked for feedback from my team, and made sure everything was done on time.
+3. Tasfia: I worked on cleaning and preparing the data, including fixing missing values and making sure everything was ready for analysis. I also created scatter plots to help show how different variables were related. I also tried to fix overfitting, but didn’t get the results I was hoping for. Even though I faced some challenges, I kept working on it and trying to solve the problem, asked for feedback from my team, and made sure everything was done on time.
