@@ -1,1 +1,1 @@
-[Click here to view the PDF](https://github.com/XavierRolex/Food-Classification-Model/tree/main/PDFs)
+[📄 View Final Report (CSE 445 Group 04)](../blob/main/PDFs/CSE445_GROUP_04_PDF_REPORT.pdf)
